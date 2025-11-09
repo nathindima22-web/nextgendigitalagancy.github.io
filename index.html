@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextGen Digital Agency</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader">
+    <div class="loader-logo">NG</div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1 class="logo">NextGen Digital Agency</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content fade-in">
+      <h2>Grow Your Business with NextGen Digital Agency</h2>
+      <p>Innovative marketing solutions to help your brand succeed online.</p>
+      <a href="#contact" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services section">
+    <h2 class="section-title fade-in">Our Services</h2>
+    <div class="service-container">
+      <div class="service-card fade-in">
+        <img src="assets/seo-icon.jpg" alt="SEO Optimization">
+        <h3>SEO Optimization</h3>
+        <p>Boost your online visibility and attract the right audience through data-driven SEO strategies.</p>
+      </div>
+      <div class="service-card fade-in">
+        <img src="assets/social-media-icon.jpg" alt="Social Media Marketing">
+        <h3>Social Media Marketing</h3>
+        <p>Engage your audience and grow your following across all major platforms with creative campaigns.</p>
+      </div>
+      <div class="service-card fade-in">
+        <img src="assets/web-design-icon.jpg" alt="Web Design">
+        <h3>Web Design</h3>
+        <p>Modern, responsive, and user-focused websites built to drive engagement and conversions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="about section">
+    <div class="about-content fade-in">
+      <img src="assets/office-team.jpg" alt="Our Team" />
+      <div>
+        <h2>About Us</h2>
+        <p>At NextGen Digital Agency, we specialize in helping brands grow through data-driven strategies and creative digital solutions. Our team of experts delivers impactful results in SEO, social media marketing, and web design — empowering businesses to thrive in the digital world.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact section">
+    <h2 class="section-title fade-in">Contact Us</h2>
+    <form id="contactForm" class="fade-in">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="thankYouMessage" class="hidden">Thank you! Your message has been sent successfully.</p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 NextGen Digital Agency | info@nextgendigital.com | +1 (555) 123-4567</p>
+    <div class="social-icons">
+      <a href="#">Facebook</a>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script>
+    // Loader
+    window.addEventListener("load", () => {
+      const loader = document.getElementById("loader");
+      loader.style.opacity = "0";
+      setTimeout(() => loader.style.display = "none", 600);
+    });
+
+    // Contact Form Message
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      document.getElementById("thankYouMessage").classList.remove("hidden");
+      this.reset();
+    });
+  </script>
+</body>
+</html>
